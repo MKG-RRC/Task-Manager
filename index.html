@@ -4,42 +4,22 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="styles.css">
-  <title>Task Manger</title>
+  <title>Task Manager</title>
 </head>
 <body>
-  <header>
-    <h1>Task Manger</h1>
-    <p>This site is for my personal Task Manager.</p>
-  </header>
+  <div class="container">
+    <h1>Task Manager</h1>
 
-  <nav>
-    <ul>
-      <li><a href="#">List of Tasks</a></li>
-      <li><a href="#">About</a></li>
-      <li><a href="#">Contact</a></li>
+    <div class="task-input">
+      <input type="text" id="taskInput" placeholder="Enter a task...">
+      <button id="addTaskBtn">Add Task</button>
+    </div>
+
+    <ul id="taskList">
+      <!-- Tasks will appear here -->
     </ul>
-  </nav>
-
-  <section>
-    <h2>This is the section to create Tasks</h2>
-
-    <button class="button-create">Create a task </button>
-
-
-
-
-
-  </section>
-
-  <footer>
-    <p>This is the Footer</p>
-  </footer>
-
-
-
-
-  <div>
-
   </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
